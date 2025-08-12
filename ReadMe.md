@@ -44,7 +44,7 @@ Contains segment definitions for "0" to "9" only, in that order. Uses the standa
 Contains segment definitions for upper and lower case characters listed at [the wikipedia page](https://en.wikipedia.org/wiki/Seven-segment_display#Letters)
 
 # Installation
-No installer is provided because the program consists of a single [executable](/SevenSegmentChar/bin/Release/net9.0=windows/SevenSegmentChar.exe) which has no dependencies other than what is standard on a Windows 11 installation. You might need to [download](https://dotnet.microsoft.com/en-us/download) the .NET 9.0 libraries from Microsoft if they are not already on your machine.
+No installer is provided because the program consists of a single [executable](/SevenSegmentChar/bin/Release/net9.0-windows/SevenSegmentChar.exe) which has no dependencies other than what is standard on a Windows 11 installation. You might need to [download](https://dotnet.microsoft.com/en-us/download) the .NET 9.0 libraries from Microsoft if they are not already on your machine.
 
 # Source Code  
 Written in C# as a WinForms application using .NET 9.0 in Visual Studio 2022. No third party components are used.
